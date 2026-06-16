@@ -7,10 +7,10 @@
 ![Capa](capa.png)
 
 ### Métricas de Faturamento
-![Faturamento](faturamento.png)
+![Faturamento](Faturamento.png)
 
 ### Simulação
-![Simulação](simulacao.png)
+![Simulação](Simulacao.png)
 
 > Business case desenvolvido para a **Karpadista**, atacadista de alimentos e bebidas de Curitiba (PR), com o objetivo de substituir planilhas Excel por um dashboard interativo em Power BI com indicadores comerciais completos e simulador de cenários de preço unitário.
 
