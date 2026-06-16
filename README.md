@@ -1,6 +1,17 @@
 # Dashboard Comercial — Análise Comercial com Simulador de Metas
 🔗 [Acesse o dashboard ao vivo](https://app.powerbi.com/view?r=eyJrIjoiZWI2MDhiNTktNjY5Zi00MDRlLTg2N2YtODMxOWNlY2RhYzQyIiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9)
 
+## Páginas do dashboard
+
+### Capa
+![Capa](capa.png)
+
+### Métricas de Faturamento
+![Faturamento](faturamento.png)
+
+### Simulação
+![Simulação](simulacao.png)
+
 > Business case desenvolvido para a **Karpadista**, atacadista de alimentos e bebidas de Curitiba (PR), com o objetivo de substituir planilhas Excel por um dashboard interativo em Power BI com indicadores comerciais completos e simulador de cenários de preço unitário.
 
 ---
@@ -185,7 +196,8 @@ O card de Faturamento na página de Análise de Metas foi construído inteiramen
 ## Autor
 
 **Sérgio Alves Luz Júnior**
-[LinkedIn](https://www.linkedin.com/in/sergioaluzjr) · Power BI · DAX · SQL · Python
+
+[LinkedIn](https://www.linkedin.com/in/sergioaluzjr)
 
 ---
 
